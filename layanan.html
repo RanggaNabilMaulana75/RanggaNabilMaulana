@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan - Layanan Publik Digital</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <i class="fa-solid fa-building-columns"></i> Layanan Digital
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="layanan.html">Layanan</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="layanan" class="layanan-section page-section">
+            <div class="container">
+                <h2>Layanan Unggulan Kami</h2>
+                <div class="layanan-grid">
+                    
+                    <div class="layanan-card" data-service="kependudukan">
+                        <i class="fa-solid fa-address-card card-icon"></i>
+                        <h3>Layanan Kependudukan</h3>
+                        <p>Urus KTP, Kartu Keluarga, dan Akta Kelahiran secara online.</p>
+                    </div>
+
+                    <div class="layanan-card" data-service="kesehatan">
+                        <i class="fa-solid fa-heart-pulse card-icon"></i>
+                        <h3>Layanan Kesehatan</h3>
+                        <p>Pendaftaran fasilitas kesehatan dan informasi program kesehatan.</p>
+                    </div>
+
+                    <div class="layanan-card" data-service="perizinan">
+                        <i class="fa-solid fa-file-signature card-icon"></i>
+                        <h3>Layanan Perizinan</h3>
+                        <p>Ajukan perizinan usaha dan bangunan dengan lebih cepat dan transparan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Email: info@layanan.go.id | Telepon: (021) 123-4567</p>
+            <p>&copy; 2025 Hak Cipta Dilindungi. Portal Layanan Publik Digital.</p>
+        </div>
+    </footer>
+
+    <div id="layanan-popup" class="popup-overlay">
+        <div class="popup-content">
+            <span class="popup-close">&times;</span> 
+            <h2 id="layanan-popup-title">Formulir Layanan</h2>
+            <p>Silakan isi formulir di bawah ini untuk mendaftar layanan.</p>
+            
+            <form id="layanan-form">
+                <div class="form-group">
+                    <label for="layanan-nama">Nama Lengkap Sesuai KTP</label>
+                    <input type="text" id="layanan-nama" name="layanan-nama" required>
+                </div>
+                <div class="form-group">
+                    <label for="layanan-email">Email Aktif</label>
+                    <input type="email" id="layanan-email" name="layanan-email" required>
+                </div>
+                
+                <div id="layanan-form-fields">
+                    </div>
+                
+                <button type="submit" class="cta-button">Ajukan Layanan</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
